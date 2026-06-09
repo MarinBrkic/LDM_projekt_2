@@ -1,0 +1,25 @@
+Podjela zadataka i zaduženja među članovima tima
+
+1. Marin Brkić
+
+- zadatak - Logička svojstva relacija u mrežama, tranzitivnost u društvenim mrežama.
+
+- opis zadatka - Zadatak člana bio je postavljanje teorijskog i logičkog okvira mreža. To obuhvaća objašnjavanje načina na koji se interakcije korisnika prevode u matematičke binarne relacije. Obrađena je simetričnost(na primjeru Facebooka) i asimetričnost(na primjeru Instagrama i X-a), te je detaljno analizirano logičko svojstvo tranzitivnosti("prijatelj mog prijatelja") na kojemu se temelje algoritmi za preporuku novih poznanstva.
+
+2. Adrian Martinčić
+
+- zadatak - Matrični prikaz društvenih mreža.
+ 
+- opis zadatka - Ovaj član tima bio je zadužen za prevođenje vizualnih grafova u strukture podataka razumljive računalima. Zadatak obuhvaća objašnjenje definicije, kreiranja i strukture matrice susjedstva (tablice nula i jedinica). Također, obrađene su matematičke razlike između matrica usmjerenih (asimetričnih) i neusmjerenih (simetričnih) grafova.
+
+3. Ognjen Trbović
+
+- zadatak - Analiza mreže i utjecaj korisnika.
+
+- opis zadatka - Zadatak ovog člana fokusirao se na primjenu metrike nad mrežama kako bi se pronašli "influenceri". Zaduženje obuhvaća matematičko objašnjenje pojma stupnja vrha, s posebnim naglaskom na usmjerene grafove gdje se analizira razlika između ulaznog stupnja (broj pratitelja) i izlaznog stupnja (broj praćenih osoba) radi izračuna ukupnog utjecaja na mreži.
+
+4. Noah Mautner
+
+- zadatak - Putevi i povezanost u grafu: Fenomen "malog svijeta".
+
+- opis zadatka - Zadatak ovog člana bio je istraživanje globalnih svojstava i udaljenosti unutar mreže. Zaduženje obuhvaća definiranje matematičkog puta i traženje najkraćeg puta između dva korisnika. Središnji dio zadatka odnosi se na objašnjavanje i matematičko dokazivanje fenomena "malog svijeta" (šest stupnjeva odvojenosti), koji pokazuje visoku razinu povezanosti modernih društvenih platformi.
